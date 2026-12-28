@@ -15,7 +15,7 @@
       },
       {
         "type": "text",
-        "text": "$(#551012)a veil between memory and void. Crafted into armor, the metal becomes a second skin that *itches*. Its purulent glow maps old scars into new constellations, each plate a tombstone for the souls it devours. The visions come sweet at first - memories not my own of cold marble halls and chanting voices. But the stone's mercy curdles quickly; now I wake choking on ash from pyres I never lit, my tongue"
+        "text": "$(#551012)a veil between memory and void. Crafted into armor, the metal becomes a second skin that $(o)itches$()$(#551012). Its purulent glow maps old scars into new constellations, each plate a tombstone for the souls it devours. The visions come sweet at first - memories not my own of cold marble halls and chanting voices. But the stone's mercy curdles quickly; now I wake choking on ash from pyres I never lit, my tongue"
       },
       {
         "type": "text",

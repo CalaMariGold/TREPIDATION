@@ -115,7 +115,7 @@ events.onPlayerInteractBlock(function(event as crafttweaker.event.PlayerInteract
 
                 // clicked stone, but player did not kill the oracle, so give hint
                 else {
-                    event.player.sendChat("§c§oThe artifact pulses weakly against the Infernal brick and dissipates. You sense an §e§oAshen power§c§o lock secrets behind trial and judgement.");
+                    event.player.sendChat("§c§oThe artifact pulses weakly against the Infernal brick and dissipates. You sense an §e§oAshen power§c§o locking secrets behind trial and judgement.");
                     Commands.call("playsound enderskills:syphon player @p ~ ~ ~ 100 0.6", event.player, event.world, true, true);
                     itemStack.mutable().shrink(1);
                     event.player.update({clickedEchoOfBetrayal: true});
@@ -130,7 +130,7 @@ events.onPlayerInteractBlock(function(event as crafttweaker.event.PlayerInteract
 events.onPlayerAdvancement(function(event as crafttweaker.event.PlayerAdvancementEvent){
     if(!event.entity.world.isRemote()){
         if(event.id == "triumph:advancements/hidden/wake_of_fire"){
-            event.player.sendChat("§c§oAs you grip the artifact, visions rapidly surge your mind... a circle of hooded figures, a tear in the air, shadows writhing, eyes open in the dark.\n§c§oIn the background, another, much taller figure stands still, radiating a cold,\n§c§obitter dissatisfaction. You feel the artifact pulling you towards a\n§e§odark obelisk§c§o nearby.");
+            event.player.sendChat("§c§oAs you grip the artifact, visions rapidly surge through your mind... a circle of hooded figures, a tear in the air, shadows writhing, eyes open in the dark.\n§c§oIn the background, another, much taller figure stands still, radiating a cold,\n§c§obitter dissatisfaction. You feel the artifact pulling you towards a\n§e§odark obelisk§c§o nearby.");
             Commands.call("playsound enderskills:animated_stone player @p ~ ~ ~ 2.0 1.5", event.player, event.entity.world, true, true);
             Commands.call("effect @e[type=da:nether_pyre] glowing", event.player, event.entity.world, true, true);
         }
@@ -164,7 +164,7 @@ events.onPlayerLeftClickBlock(function(event as crafttweaker.event.PlayerLeftCli
             if(event.block.displayName == "Barrier §4Alpha"){
                 if(!isNull(playerHoldItemStack)){
                     if (veilstriumPick.matches(playerHoldItemStack) || netherrackPick.matches(playerHoldItemStack) || glowoodPick.matches(playerHoldItemStack)) {  
-                        event.player.sendChat("§c§oAs you strike the barrier above you, a haunting realization dawns: A tool much stronger than your " + event.player.currentItem.displayName + " will be required to shatter\n§c§othis engimatic veil, one steeped in the essence of Withering... You feel a\n§c§opull towards an §e§oancient fortress§c§o nearby.");
+                        event.player.sendChat("§c§oAs you strike the barrier above you, a haunting realization dawns: A tool much stronger than your " + event.player.currentItem.displayName + " will be required to shatter\n§c§othis enigmatic veil, one steeped in the essence of Withering... You feel a\n§c§opull towards an §e§oancient fortress§c§o nearby.");
                         Commands.call("playsound quark:item.soul_bead.curse player @p ~ ~ ~ 5.0 1.0 1.0", event.player, event.world, true, true);
                         event.player.update({clickedNetherBarrier: true});
                     }
@@ -194,14 +194,14 @@ events.onEntityLivingDeath(function(event as crafttweaker.event.EntityLivingDeat
                     var totalSecondsElasped = 3600 - totalSecs;
                     var secondsElasped = totalSecondsElasped % 60;
                     var minutesElasped = (totalSecondsElasped % 3600) / 60;
-                    event.player.sendChat("§a" + player_name + " killed The Ashen Oracle with §c" + minutes + ":" + seconds + " §aleft (" + minutesElasped + ":" + secondsElasped + " elasped)." );
+                    event.player.sendChat("§a" + player_name + " killed The Ashen Oracle with §c" + minutes + ":" + seconds + " §aleft (" + minutesElasped + ":" + secondsElasped + " elapsed)." );
                     if(timerBonusCount >= 1){
                         event.player.sendChat("§aTimer Bonuses Used: §4" + timerBonusCount);
                     }
                     server.commandManager.executeCommand(server, "effect @a regeneration 60");
                     server.commandManager.executeCommand(server, "effect @a invisibility 60");
                     server.commandManager.executeCommand(server, "effect @a minecraft:glowing 60");
-                    event.player.sendChat("§6A mysterious yet benevolent aura surrounds you, granting you temporary invisiblity, for now...");
+                    event.player.sendChat("§6A mysterious yet benevolent aura surrounds you, granting you temporary invisibility, for now...");
 
                     // Increase sanity
                     Commands.call("sanity add " + event.player.name + " 25", event.player, event.world, true, true);
@@ -246,7 +246,7 @@ events.onEntityLivingDeath(function(event as crafttweaker.event.EntityLivingDeat
                     var totalSecondsElasped = 3600 - totalSecs;
                     var secondsElasped = totalSecondsElasped % 60;
                     var minutesElasped = (totalSecondsElasped % 3600) / 60;
-                    event.player.sendChat("§a" + player_name + " killed The Wither with §c" + minutes + ":" + seconds + " §aleft (" + minutesElasped + ":" + secondsElasped + " elasped)." );
+                    event.player.sendChat("§a" + player_name + " killed The Wither with §c" + minutes + ":" + seconds + " §aleft (" + minutesElasped + ":" + secondsElasped + " elapsed)." );
                     if(timerBonusCount >= 1){
                         event.player.sendChat("§aTimer Bonuses Used: §4" + timerBonusCount);
                     }
@@ -255,7 +255,7 @@ events.onEntityLivingDeath(function(event as crafttweaker.event.EntityLivingDeat
                     server.commandManager.executeCommand(server, "effect @a invisibility 120");
                     server.commandManager.executeCommand(server, "effect @a potioncore:slow_fall 120");
                     server.commandManager.executeCommand(server, "effect @a minecraft:glowing 120");
-                    event.player.sendChat("§6A mysterious yet benevolent aura surrounds you, granting you temporary invisiblity, for now...");
+                    event.player.sendChat("§6A mysterious yet benevolent aura surrounds you, granting you temporary invisibility, for now...");
 
                     // Increase sanity
                     Commands.call("sanity add " + event.player.name + " 25", event.player, event.world, true, true);
@@ -306,7 +306,7 @@ events.onPlayerInteractEntity(function(event as crafttweaker.event.PlayerInterac
                 }
                 else {
                     if(isNull(event.player.data.clickedNetherObelisk) || event.player.data.clickedNetherObelisk == false){
-                        event.player.sendChat("§c§oA chill settles as you approach the obelisk, but nothing stirs. Something waits, requiring a §e§orelic forged in wrath and memory§c§o");
+                        event.player.sendChat("§c§oA chill settles as you approach the obelisk, but nothing stirs. Something waits, requiring a §e§orelic forged in wrath and memory§c§o.");
                         Commands.call("playsound minecraft:ui.toast.in master @p ~ ~ ~ 10", event.player, event.world, true, true);
                         event.player.update({clickedNetherObelisk: true});
                     }
@@ -321,7 +321,7 @@ events.onPlayerInteractEntity(function(event as crafttweaker.event.PlayerInterac
             // Dreadstone Tablet
             if (tablet.matches(itemStack1)) {  
                 if(event.target.definition.name == "PigZombie"){
-                    event.player.sendChat("§c§oAs you raise the §e§oDreadstone Tablet§c§o to the Dreadswine, it shatters in your hands, releasing a surge of dark energy. You notice faint tear trace down the Dreadswine's face as the fragments of the tablet disintegrate into dust.");
+                    event.player.sendChat("§c§oAs you raise the §e§oDreadstone Tablet§c§o to the Dreadswine, it shatters in your hands, releasing a surge of dark energy. You notice a faint tear trace down the Dreadswine's face as the fragments of the tablet disintegrate into dust.");
                     Commands.call("playsound enderskills:syphon player @p ~ ~ ~ 100 0.6", event.player, event.world, true, true);
                     Commands.call("sanity remove " + event.player.name + " 5", event.player, event.world, true, true);
                     Commands.call("effect @p wither 5", event.player, event.world, true, true);
