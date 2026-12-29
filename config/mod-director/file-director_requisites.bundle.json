@@ -1,0 +1,51 @@
+{
+	"url":
+	[
+		{
+	            "url": "https://optifine.net/adloadx?f=preview_OptiFine_1.12.2_HD_U_G6_pre1.jar",
+	            "follows": ["preview OptiFine 1.12.2 HD U G6 pre1"],
+	            "fileName": "OptiFine_1.12.2_HD_U_G6_pre1.jar",
+	            "options": { "launchwrapperTweakerForceNext": true },
+	            "metadata": {
+	                "side": "CLIENT"
+	            },
+	            "installationPolicy": {
+	                "description": "MANDATORY! Downloads OptiFine from the official site."
+	            }
+	    },
+		{
+	            "url": "https://github.com/CalaMariGold/RPG-Hud-1.12/releases/download/3.8.3/1.12.Forge.RPG-HUD-3.8.3.jar",
+	            "metadata": {
+	                "side": "CLIENT"
+	            },
+	            "installationPolicy": {
+	                "description": "MANDATORY! Downloads CalaMariGold's fork of RPG-HUD from GitHub."
+	            }
+	    },
+		{
+	            "url": "https://cdn.modrinth.com/data/Si3V1hU5/versions/rikVrppT/hitindication-1.12.2-2.0.jar",
+	            "metadata": {
+	                "side": "CLIENT"
+	            },
+	            "installationPolicy": {
+	                "description": "MANDATORY! Downloads Hit Indication from Modrinth."
+	            }
+	    }
+	],
+
+	"curse":
+	[
+		{
+			"addonId": 1336201,
+			"fileId": 7769030,
+			"metadata": {
+				"side": "CLIENT"
+			},
+			"installationPolicy": {
+				"description": "OPTIONAL! Please fully read! Downloads Improved Cleanroom Relauncher from CurseForge. This mod will load TREPIDATION with Cleanroom Loader, a fork of Forge, allowing for Java 24 to be used instead of the outdated Java 8. For many, this will reduce memory usage and startup time, increase world generation speed, and other performance improvements. HOWEVER, some users have reported a significant performance decrease, especially on older systems. Try it and compare with/without Cleanroom Relauncher.",
+				"optionalKey": "Performance",
+				"selectedByDefault": false
+			}
+		}
+	]
+}
