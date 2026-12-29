@@ -101,7 +101,7 @@
     "async_occlusion_mode": "ONLY_SHADOW"
   },
   "overlay": {
-    "fps_mode": "DETAILED",
+    "fps_mode": "OFF",
     "fps_position": "TOP_LEFT",
     "refresh_interval": 500,
     "scale": 100,
